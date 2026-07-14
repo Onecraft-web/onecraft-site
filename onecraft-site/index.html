@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#050608" />
+    <meta name="description" content="ONECRAFT - kaliteli Minecraft Survival deneyimi." />
+    <meta name="keywords" content="ONECRAFT, Minecraft, Survival, Türk Minecraft sunucusu" />
+    <meta property="og:title" content="ONECRAFT | Minecraft Survival" />
+    <meta property="og:description" content="En kaliteli Minecraft Survival sunucusu." />
+    <meta property="og:type" content="website" />
+    <title>ONECRAFT | Minecraft Survival</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="page-loader" class="page-loader" aria-label="Sayfa yükleniyor" role="status">
+      <div class="loader-mark">ONE<span>CRAFT</span></div>
+      <div class="loader-line"><span></span></div>
+      <p>SUNUCU DÜNYASI HAZIRLANIYOR</p>
+    </div>
+
+    <div id="particles-js" aria-hidden="true"></div>
+    <div class="grid-overlay" aria-hidden="true"></div>
+    <div class="custom-cursor" aria-hidden="true"></div>
+    <div class="custom-cursor-dot" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+      <nav class="navbar container" aria-label="Ana menü">
+        <a class="brand" href="#hero" aria-label="ONECRAFT ana sayfa">
+          <span class="brand-cube" aria-hidden="true"></span>ONE<span>CRAFT</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Menüyü aç">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-menu" id="main-menu">
+          <div class="nav-links">
+            <a class="active" href="#hero">Anasayfa</a>
+            <a href="#account">Hesap</a>
+            <a href="#admin">Yönetim</a>
+            <a href="#contact">İletişim</a>
+            <a href="#rules">Kurallar</a>
+          </div>
+          <div class="nav-socials">
+            <a class="icon-link discord" href="https://discord.gg/4B3pceTPgu" target="_blank" rel="noopener noreferrer" aria-label="Discord'a git">DC</a>
+            <a class="icon-link kick" href="https://kick.com/tankermamut" target="_blank" rel="noopener noreferrer" aria-label="Kick'e git">K</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="hero-orb orb-one" aria-hidden="true"></div>
+        <div class="hero-orb orb-two" aria-hidden="true"></div>
+        <div class="pixel-cube cube-one" aria-hidden="true"></div>
+        <div class="pixel-cube cube-two" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <p class="eyebrow" data-aos="fade-down" data-aos-duration="700"><span></span> SURVIVAL DÜNYASINA HOŞ GELDİN</p>
+          <h1 id="hero-title" data-aos="zoom-in" data-aos-duration="900">ONE<span>CRAFT</span></h1>
+          <p class="hero-tagline" data-aos="fade-up" data-aos-delay="150"><span id="typed-subtitle">En Kaliteli Minecraft Survival Sunucusu</span></p>
+          <div class="server-ip-card glass-card" data-aos="fade-up" data-aos-delay="250">
+            <div class="ip-status"><i></i> SUNUCU IP</div>
+            <code id="server-ip">supply-invasion.gl.joinmc.link</code>
+            <button class="btn btn-primary ripple" id="copy-ip" type="button">
+              <span aria-hidden="true">⧉</span> Kopyala
+            </button>
+          </div>
+          <div class="hero-actions" data-aos="fade-up" data-aos-delay="350">
+            <a class="btn btn-ghost ripple" href="#account">Hesap Oluştur <span aria-hidden="true">→</span></a>
+            <a class="play-link" href="https://discord.gg/4B3pceTPgu" target="_blank" rel="noopener noreferrer"><span class="play-icon" aria-hidden="true">▶</span> Topluluğa Katıl</a>
+          </div>
+          <a class="scroll-hint" href="#features" aria-label="Aşağı kaydır"><span></span>KAYDIR</a>
+        </div>
+      </section>
+
+      <section class="section features" id="features" aria-labelledby="features-title">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <p class="eyebrow"><span></span> NEDEN ONECRAFT?</p>
+            <h2 id="features-title">Macera, rekabet ve <em>topluluk</em> aynı dünyada.</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card glass-card" data-aos="fade-up" data-aos-delay="0">
+              <div class="feature-icon">⌁</div>
+              <h3>Akıcı Deneyim</h3>
+              <p>Optimizasyon odaklı dünyada kesintisiz Survival macerası seni bekliyor.</p>
+            </article>
+            <article class="feature-card glass-card" data-aos="fade-up" data-aos-delay="120">
+              <div class="feature-icon">◇</div>
+              <h3>Adil Oyun</h3>
+              <p>Hileye karşı kararlı yaklaşımımızla herkes için dengeli bir oyun alanı sağlarız.</p>
+            </article>
+            <article class="feature-card glass-card" data-aos="fade-up" data-aos-delay="240">
+              <div class="feature-icon">✦</div>
+              <h3>Güçlü Topluluk</h3>
+              <p>Etkinlikler, yeni dostluklar ve her gün büyüyen bir oyuncu topluluğu.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section account-section" id="account" aria-labelledby="account-title">
+        <div class="container account-layout">
+          <div class="section-copy" data-aos="fade-right">
+            <p class="eyebrow"><span></span> OYUNCU ALANI</p>
+            <h2 id="account-title">Dünyadaki yerini <em>al.</em></h2>
+            <p>Hesabını oluştur, profilini yönet ve ONECRAFT topluluğuna katıl. Bu sürüm, backend bağlanana kadar tarayıcı içi demo verisi kullanır.</p>
+            <ul class="check-list">
+              <li><span>✓</span> Güçlü şifre denetimi</li>
+              <li><span>✓</span> Profil fotoğrafı önizlemesi</li>
+              <li><span>✓</span> API entegrimine hazır yapı</li>
+            </ul>
+          </div>
+
+          <div class="account-shell glass-card" data-aos="fade-left">
+            <div class="account-tabs" role="tablist" aria-label="Hesap işlemleri">
+              <button id="register-tab" class="account-tab active" type="button" role="tab" aria-selected="true" aria-controls="register-panel">Kayıt Ol</button>
+              <button id="login-tab" class="account-tab" type="button" role="tab" aria-selected="false" aria-controls="login-panel">Giriş Yap</button>
+              <button id="profile-tab" class="account-tab" type="button" role="tab" aria-selected="false" aria-controls="profile-panel">Profil</button>
+            </div>
+
+            <div class="account-panels">
+              <form id="register-panel" class="account-form active" role="tabpanel" aria-labelledby="register-tab" novalidate>
+                <div class="form-intro"><h3>Yeni macerana başla</h3><p>Alanların tamamını dikkatlice doldur.</p></div>
+                <div class="avatar-picker">
+                  <label class="avatar-preview" for="avatar-input" aria-label="Profil fotoğrafı seç">
+                    <img id="avatar-preview-image" alt="Profil fotoğrafı önizlemesi" hidden />
+                    <span id="avatar-placeholder">OC</span><b>+</b>
+                  </label>
+                  <div><label for="avatar-input">Profil fotoğrafı <small>(isteğe bağlı)</small></label><input id="avatar-input" type="file" accept="image/png,image/jpeg,image/webp" /></div>
+                </div>
+                <div class="form-row">
+                  <label>Kullanıcı adı<input id="register-username" name="username" autocomplete="username" minlength="3" maxlength="20" required placeholder="OyuncuAdın" /><small class="field-error"></small></label>
+                  <label>E-posta<input id="register-email" name="email" type="email" autocomplete="email" required placeholder="oyuncu@ornek.com" /><small class="field-error"></small></label>
+                </div>
+                <div class="form-row">
+                  <label>Şifre<span class="password-wrap"><input id="register-password" name="password" type="password" autocomplete="new-password" required placeholder="En az 8 karakter" /><button class="password-toggle" type="button" aria-label="Şifreyi göster">◉</button></span><small class="field-error"></small></label>
+                  <label>Şifre tekrar<span class="password-wrap"><input id="register-confirm" name="confirmPassword" type="password" autocomplete="new-password" required placeholder="Şifreni tekrar gir" /><button class="password-toggle" type="button" aria-label="Şifreyi göster">◉</button></span><small class="field-error"></small></label>
+                </div>
+                <div class="strength-meter" aria-label="Şifre gücü"><div><span id="strength-bar"></span></div><small id="strength-label">Şifre gücü: Bekleniyor</small></div>
+                <button class="btn btn-primary btn-wide ripple" type="submit">Hesap Oluştur <span aria-hidden="true">→</span></button>
+                <p class="form-note">Kayıt olarak <a href="#rules">sunucu kurallarını</a> kabul etmiş olursun.</p>
+              </form>
+
+              <form id="login-panel" class="account-form" role="tabpanel" aria-labelledby="login-tab" hidden novalidate>
+                <div class="form-intro"><h3>Tekrar hoş geldin</h3><p>Oyuncu hesabına güvenli biçimde giriş yap.</p></div>
+                <label>Kullanıcı adı veya e-posta<input id="login-identity" name="identity" autocomplete="username" required placeholder="OyuncuAdın" /><small class="field-error"></small></label>
+                <label>Şifre<span class="password-wrap"><input id="login-password" name="password" type="password" autocomplete="current-password" required placeholder="Şifren" /><button class="password-toggle" type="button" aria-label="Şifreyi göster">◉</button></span><small class="field-error"></small></label>
+                <button class="btn btn-primary btn-wide ripple" type="submit">Giriş Yap <span aria-hidden="true">→</span></button>
+                <button class="text-button" id="show-demo-admin" type="button">Yönetim paneli demosunu görüntüle</button>
+              </form>
+
+              <section id="profile-panel" class="account-form profile-panel" role="tabpanel" aria-labelledby="profile-tab" hidden>
+                <div id="logged-out-profile" class="empty-profile"><span>◎</span><h3>Henüz giriş yapmadın</h3><p>Profil bilgilerini görmek için hesabına giriş yap.</p><button class="btn btn-ghost" type="button" data-open-tab="login">Giriş Yap</button></div>
+                <div id="logged-in-profile" hidden>
+                  <div class="profile-header"><div class="profile-avatar" id="profile-avatar">OC</div><div><p class="role-pill" id="profile-role">OYUNCU</p><h3 id="profile-name">Oyuncu</h3><span id="profile-email">oyuncu@ornek.com</span></div></div>
+                  <div class="profile-stats"><div><small>Kayıt tarihi</small><strong id="profile-date">—</strong></div><div><small>Aktiflik</small><strong class="online"><i></i> Çevrimiçi</strong></div></div>
+                  <div class="profile-actions"><button class="btn btn-ghost ripple" id="profile-settings" type="button">Ayarlar</button><button class="btn btn-danger ripple" id="logout-button" type="button">Çıkış Yap</button></div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section admin-section" id="admin" aria-labelledby="admin-title">
+        <div class="container">
+          <div class="admin-intro" data-aos="fade-up">
+            <div><p class="eyebrow"><span></span> YÖNETİM MERKEZİ</p><h2 id="admin-title">Sunucunun kontrolü <em>sende.</em></h2></div>
+            <button id="open-admin-demo" class="btn btn-ghost ripple" type="button">Demo panelini aç <span aria-hidden="true">↗</span></button>
+          </div>
+          <div id="admin-gate" class="admin-gate glass-card" data-aos="zoom-in">
+            <div class="gate-icon">⌘</div><h3>Yönetim paneli kilitli</h3><p>Yalnızca yetkilendirilmiş yöneticiler erişebilir. Aşağıdaki arayüz güvenli backend entegrasyonu için hazırdır.</p><button class="btn btn-primary ripple" data-open-admin type="button">Panel demosunu önizle</button>
+          </div>
+          <div id="admin-dashboard" class="admin-dashboard" hidden>
+            <div class="admin-banner"><span>DEMO MODU</span> Bu görünüm yerel örnek verilerle çalışır. Gerçek erişim kontrolü sunucu tarafında yapılmalıdır.<button id="close-admin-demo" type="button" aria-label="Demo panelini kapat">×</button></div>
+            <div class="admin-shell glass-card">
+              <aside class="admin-sidebar">
+                <a class="admin-logo" href="#admin">ONE<span>CRAFT</span><small>CONTROL</small></a>
+                <div class="admin-nav" role="tablist" aria-label="Yönetim menüsü">
+                  <button class="admin-nav-item active" data-admin-tab="dashboard" type="button">▦ Dashboard</button>
+                  <button class="admin-nav-item" data-admin-tab="players" type="button">♙ Oyuncular</button>
+                  <button class="admin-nav-item" data-admin-tab="permissions" type="button">⌘ Yetkiler</button>
+                  <button class="admin-nav-item" data-admin-tab="content" type="button">◈ İçerik</button>
+                  <button class="admin-nav-item" data-admin-tab="settings" type="button">⚙ Ayarlar</button>
+                </div>
+                <p class="admin-user"><span>AD</span> Admin<br /><small>Yönetici hesabı</small></p>
+              </aside>
+              <div class="admin-content">
+                <div class="admin-topbar"><div><p>14 TEMMUZ 2026</p><h3 id="admin-panel-title">Dashboard</h3></div><button class="notification-button" type="button" aria-label="Bildirimler">♢<b>3</b></button></div>
+                <section class="admin-tab-panel active" id="dashboard-panel">
+                  <div class="admin-stat-grid">
+                    <article class="admin-stat"><span class="stat-symbol cyan">♙</span><div><small>TOPLAM OYUNCU</small><strong>1.284</strong><em>↗ %12,8</em></div></article>
+                    <article class="admin-stat"><span class="stat-symbol violet">◉</span><div><small>ÇEVRİMİÇİ</small><strong>142</strong><em>● Canlı</em></div></article>
+                    <article class="admin-stat"><span class="stat-symbol orange">⌁</span><div><small>BUGÜNKÜ GİRİŞ</small><strong>328</strong><em>↗ %6,4</em></div></article>
+                    <article class="admin-stat"><span class="stat-symbol red">⊘</span><div><small>AKTİF BAN</small><strong>17</strong><em>↘ %2,1</em></div></article>
+                  </div>
+                  <div class="admin-charts"><article class="chart-card"><div class="card-title"><div><h4>Oyuncu aktivitesi</h4><p>Son 7 gün</p></div><button type="button">Haftalık⌄</button></div><canvas id="activity-chart" aria-label="Son yedi gün oyuncu aktivitesi grafiği"></canvas></article><article class="activity-card"><div class="card-title"><div><h4>Son işlemler</h4><p>Canlı akış</p></div><button type="button">Tümü</button></div><ul class="activity-list"><li><i class="success-dot"></i><p><b>DarkMiner</b> giriş yaptı<small>2 dk önce</small></p></li><li><i class="warn-dot"></i><p><b>BuilderTR</b> uyarı aldı<small>18 dk önce</small></p></li><li><i class="cyan-dot"></i><p>Yeni duyuru yayınlandı<small>1 sa önce</small></p></li><li><i class="danger-dot"></i><p><b>XX_Pro_XX</b> banlandı<small>3 sa önce</small></p></li></ul></article></div>
+                </section>
+                <section class="admin-tab-panel" id="players-panel" hidden>
+                  <div class="panel-toolbar"><div><h4>Oyuncu yönetimi</h4><p>Oyuncu bilgilerini, banları ve rolleri yönet.</p></div><button class="btn btn-primary ripple" id="add-player" type="button">+ Oyuncu Ekle</button></div>
+                  <label class="search-input"><span>⌕</span><input id="player-search" type="search" placeholder="Oyuncu ara..." /></label>
+                  <div class="table-wrap"><table><thead><tr><th>OYUNCU</th><th>ROL</th><th>DURUM</th><th>KAYIT</th><th>İŞLEM</th></tr></thead><tbody id="players-table"></tbody></table></div>
+                </section>
+                <section class="admin-tab-panel" id="permissions-panel" hidden>
+                  <div class="panel-toolbar"><div><h4>Yetki matrisi</h4><p>Rol bazlı yetkileri gözden geçir.</p></div><button class="btn btn-ghost" id="save-permissions" type="button">Değişiklikleri Kaydet</button></div>
+                  <div id="permission-grid" class="permission-grid"></div>
+                </section>
+                <section class="admin-tab-panel" id="content-panel" hidden>
+                  <div class="content-columns"><article class="admin-form-card"><h4>Duyuru oluştur</h4><p>Oyunculara yeni bir bilgilendirme yayınla.</p><form id="announcement-form"><label>Başlık<input id="announcement-title" required maxlength="80" placeholder="Örn. Hafta sonu etkinliği" /></label><label>Duyuru metni<textarea id="announcement-body" required rows="4" placeholder="Duyuru içeriğini yaz..."></textarea></label><button class="btn btn-primary ripple" type="submit">Duyuruyu Yayınla</button></form></article><article class="admin-form-card"><h4>Son duyurular</h4><ul id="announcement-list" class="announcement-list"><li><span>DUYURU</span><div><b>Survival sezonu başladı!</b><p>Yeni dünyada maceranı şimdi başlat.</p></div></li><li><span>HABER</span><div><b>Discord çekilişi</b><p>Topluluğa katıl, ödülleri kaçırma.</p></div></li></ul></article></div>
+                </section>
+                <section class="admin-tab-panel" id="settings-panel" hidden>
+                  <div class="content-columns"><article class="admin-form-card"><h4>Sunucu bağlantıları</h4><p>Değişiklikler bu demo tarayıcısında saklanır.</p><form id="server-settings-form"><label>Sunucu IP<input id="setting-ip" required /></label><label>Discord bağlantısı<input id="setting-discord" type="url" required /></label><label>Kick bağlantısı<input id="setting-kick" type="url" required /></label><button class="btn btn-primary ripple" type="submit">Ayarları Kaydet</button></form></article><article class="admin-form-card maintenance-card"><div><h4>Bakım modu</h4><p>Sunucuyu kısa süreli olarak bakım sayfasına al.</p></div><label class="switch"><input id="maintenance-switch" type="checkbox" /><span></span></label><hr /><h4>Yedek</h4><p>Gerçek sistemde burada şifreli veritabanı yedeği başlatılır.</p><button id="backup-button" class="btn btn-ghost ripple" type="button">Yedek Al</button></article></div>
+                </section>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-card glass-card" data-aos="zoom-in">
+          <div><p class="eyebrow"><span></span> BİZİMLE OYNA</p><h2 id="contact-title">Topluluğun parçası <em>ol.</em></h2><p>Etkinliklerden ilk sen haberdar ol. Yeni arkadaşlarınla ONECRAFT dünyasını keşfet.</p></div>
+          <div class="contact-actions"><a class="btn btn-primary ripple" href="https://discord.gg/4B3pceTPgu" target="_blank" rel="noopener noreferrer">Discord'a Katıl</a><a class="btn btn-ghost ripple" href="https://kick.com/tankermamut" target="_blank" rel="noopener noreferrer">Kick Yayınları</a></div>
+        </div>
+      </section>
+
+      <section class="section rules-section" id="rules" aria-labelledby="rules-title">
+        <div class="container">
+          <div class="section-heading rules-heading" data-aos="fade-right">
+            <p class="eyebrow"><span></span> TOPLULUK REHBERİ</p>
+            <h2 id="rules-title">ONECRAFT <em>Kuralları</em></h2>
+            <p>Herkes için huzurlu ve adil bir oyun deneyimi oluşturmak adına kurallara uymanı bekliyoruz.</p>
+          </div>
+          <div class="rules-grid">
+            <article class="rule-card glass-card" data-aos="fade-right"><b>01</b><h3>Saygı</h3><p><mark>KÜFÜR</mark>, hakaret ve dini/milli değerlere küfür kesinlikle yasaktır.</p></article>
+            <article class="rule-card glass-card" data-aos="fade-right" data-aos-delay="60"><b>02</b><h3>Reklam</h3><p>Sunucu içinde veya DM üzerinden <mark>REKLAM</mark> yapmak ban sebebidir.</p></article>
+            <article class="rule-card glass-card" data-aos="fade-right" data-aos-delay="120"><b>03</b><h3>Hile</h3><p>X-Ray, Fly veya her türlü <mark>HİLE</mark>/bug kullanımı yasaktır.</p></article>
+            <article class="rule-card glass-card" data-aos="fade-right" data-aos-delay="180"><b>04</b><h3>Düzen</h3><p>Spam yapma, sesli kanallarda insanları rahatsız etme.</p></article>
+            <article class="rule-card glass-card" data-aos="fade-right" data-aos-delay="240"><b>05</b><h3>Yetki</h3><p>Boş yere yetkili etiketlemek ve yetki istemek yasaktır.</p></article>
+            <article class="rule-card glass-card" data-aos="fade-right" data-aos-delay="300"><b>06</b><h3>Sohbet</h3><p>Chatte sürekli CAPSLOCK kullanma.</p></article>
+            <article class="rule-card glass-card" data-aos="fade-right" data-aos-delay="360"><b>07</b><h3>Spawn</h3><p><mark>SPAWN</mark>'da diğer insanlarla savaşa girme; atılma ve ban sebebidir.</p></article>
+          </div>
+          <aside class="rules-note" data-aos="fade-up"><span>!</span><p><mark>NOT</mark> Sunucuya girdiğin an bu kuralları kabul etmiş sayılırsın. Kurallara uymayan oyuncular sunucudan uzaklaştırılır.</p></aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-top"><a class="brand" href="#hero"><span class="brand-cube" aria-hidden="true"></span>ONE<span>CRAFT</span></a><p>Kaliteli Survival deneyiminin yeni adresi.</p><div class="footer-links"><a href="https://discord.gg/4B3pceTPgu" target="_blank" rel="noopener noreferrer">Discord</a><a href="https://kick.com/tankermamut" target="_blank" rel="noopener noreferrer">Kick</a><button id="footer-copy-ip" type="button">Sunucu IP</button></div></div>
+      <div class="container footer-bottom"><span>© 2026 ONECRAFT. Tüm hakları saklıdır.</span><a href="#top">Yukarı çık ↑</a></div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"><span id="toast-icon">✓</span><p id="toast-message">IP Kopyalandı!</p></div>
+    <dialog id="player-modal" class="modal"><form id="player-form" method="dialog"><button class="modal-close" type="button" aria-label="Kapat">×</button><p class="eyebrow"><span></span> OYUNCU KAYDI</p><h3>Oyuncu Ekle</h3><label>Kullanıcı adı<input id="new-player-name" required maxlength="20" /></label><label>E-posta<input id="new-player-email" type="email" required /></label><div class="modal-actions"><button class="btn btn-ghost" type="button" data-close-modal>Vazgeç</button><button class="btn btn-primary" type="submit">Oyuncu Ekle</button></div></form></dialog>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
